@@ -29,7 +29,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/BACHELOR%20OF%20TECHNOLOGY-COMPUTER%20SCIENCE%20%26%20ENGINEERING%20(AI%20%26%20ML)%20%7C%202025--2029-A21517?style=flat-square" alt="Bachelor of Technology in Computer Science and Engineering AI and ML, 2025–2029"/>
+<img src="https://img.shields.io/badge/BACHELOR%20OF%20TECHNOLOGY-COMPUTER%20SCIENCE%20%26%20ENGINEERING%20(AI%20%26%20ML)%20%7C%202025--2029-A21517?style=flat-square" alt="BTech in CSE AI nd ML| 2025–2029"/>
 
 </div>
 
