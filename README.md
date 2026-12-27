@@ -1,92 +1,186 @@
 
-<div align="center">
+<p align="center">
 
-<img src="https://raw.githubusercontent.com/aritrapal888/Aritra-Portfolio/main/docs/readme-hero.svg" width="100%" alt="Aritra Pal — Software Developer, AI Explorer, Creative Editor" />
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Your%20Name&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Your%20Role%20%C2%B7%20Your%20Highlight&descSize=24&descAlignY=64" width="100%" alt="Your Name, Your Role" /></a>
 
-<br/>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+your+first+line.;%3E+your+second+line.;%3E+your+third+line." width="100%" alt="Your typing lines" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-E85A4D?style=for-the-badge&logo=vercel&logoColor=F4F0E9)](https://aritra-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-191116?style=for-the-badge&logo=linkedin&logoColor=F4F0E9)](https://www.linkedin.com/in/aritra-pal-a30b9b369/)
-[![GitHub](https://img.shields.io/badge/GITHUB-191116?style=for-the-badge&logo=github&logoColor=F4F0E9)](https://github.com/aritrapal888)
+</p>
 
-<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=E85A4D&center=true&vCenter=true&width=650&lines=Building+software+with+purpose.;Exploring+AI%2FML+and+intelligent+systems.;Learning%2C+experimenting%2C+and+shipping.;Turning+ideas+into+working+projects." alt="Typing introduction" />
+<p align="center">
 
-</div>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
 
----
+  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-A21517?style=for-the-badge" alt="Portfolio" /></a>
 
-## About Me
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
 
-I'm a Computer Science undergraduate specializing in **Artificial Intelligence and Machine Learning**.
+</p>
 
-- Interested in software development, AI/ML, and building useful digital products.
-- Enjoy turning ideas into projects and experimenting with new technologies.
-- Explore AI-assisted development tools and prompt engineering as part of my workflow.
-- Always learning, building, and improving through hands-on experience.
 
----
+<p align="center">
 
-## Education
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
 
-**B.Tech — Computer Science and Engineering (AI & ML)**  
-Haldia Institute of Technology  
-`2025 – 2029`
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
 
----
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
 
-## Selected Projects
+</p>
 
-| Project | Overview |
-|:--|:--|
-| **AeroAtlas** | NASA Space Apps 2026 project focused on 3D Mars EVA planning around Jezero Crater. |
-| **Maitri** | Android emergency-response concept. Contributed to responder-side workflows, issue fixes, and scalability planning. |
-| **KARIGAR** | Contributed to backend development and API implementation. |
-| **DevAI** | An AI-powered coding companion concept for understanding and exploring GitHub repositories. Currently in development. |
 
-Explore my repositories for more projects and experiments.
+## 🧬 about
 
----
 
-## Tech Stack
+```python
 
-<div align="center">
+me = {
 
-**Languages**
+    "does":     "what you do, in one line",
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark" alt="Python, TypeScript, JavaScript" />
+    "based":    "your city / country",
 
-<br/>
+    "was":      "your past role @ company",
 
-**Frontend & Backend**
+    "degree":   "your degree, school",
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi&theme=dark" alt="React, Next.js, FastAPI" />
+    "learning": "what you are learning",
 
-<br/>
+    "speaks":   ["Language 1", "Language 2"],
 
-**Database, Tools & Development**
+    "pronouns": "your pronouns",
 
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode&theme=dark" alt="PostgreSQL, Docker, Git, GitHub, VS Code" />
+}
 
-</div>
+```
 
----
 
-## Let's Connect
+<details>
 
-I'm always open to connecting with developers, collaborating on interesting ideas, and learning from people building meaningful things.
+<summary><b>🌱 how I got here. click for the short version</b></summary>
 
-<div align="center">
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-E85A4D?style=for-the-badge&logo=vercel&logoColor=F4F0E9)](https://aritra-portfolio.vercel.app)
+<table>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-191116?style=for-the-badge&logo=linkedin&logoColor=F4F0E9)](https://www.linkedin.com/in/aritra-pal-a30b9b369/)
+  <tr><td><b>Year</b></td><td>what happened</td></tr>
 
-<br/>
+  <tr><td><b>Year</b></td><td>what happened</td></tr>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:08090D,50:191116,100:08090D&height=2&section=footer" width="100%" alt="" />
+  <tr><td><b>Year</b></td><td>what happened</td></tr>
 
-<sub>DESIGN · DEVELOP · CREATE</sub>
+</table>
 
-</div>
+</details>
+
+
+## 💼 experience
+
+
+<table>
+
+  <tr>
+
+    <td width="36%" valign="top"><b>Your Role</b><br /><sub>Company, City · Year</sub></td>
+
+    <td valign="top">What you did, in one or two lines.</td>
+
+  </tr>
+
+  <tr>
+
+    <td width="36%" valign="top"><b>Your Role</b><br /><sub>Company, City · Year to Year</sub></td>
+
+    <td valign="top">What you did, in one or two lines.</td>
+
+  </tr>
+
+</table>
+
+
+## 🚀 projects
+
+
+<table>
+
+  <tr>
+
+    <td width="50%" valign="top">
+
+      <h3>☁️ <a href="https://PROJECT_LINK">Project One</a></h3>
+
+      <sub><b>short label · live demo</b></sub>
+
+      <p>What it does, in one or two sentences.</p>
+
+      <p><code>Tool</code> <code>Tool</code> <code>Tool</code></p>
+
+      <a href="https://PROJECT_LINK"><img src="https://img.shields.io/badge/try_the_demo-A21517?style=for-the-badge" alt="Try the demo" /></a>
+
+    </td>
+
+    <td width="50%" valign="top">
+
+      <h3>🩺 Project Two</h3>
+
+      <sub><b>short label</b></sub>
+
+      <p>What it does, in one or two sentences.</p>
+
+      <p><code>Tool</code> <code>Tool</code></p>
+
+    </td>
+
+  </tr>
+
+  <tr>
+
+    <td width="50%" valign="top">
+
+      <h3>🌍 Project Three</h3>
+
+      <sub><b>short label</b></sub>
+
+      <p>What it does, in one or two sentences.</p>
+
+      <p><code>Tool</code></p>
+
+    </td>
+
+    <td width="50%" valign="top">
+
+      <h3>📂 <a href="https://github.com/YOUR_USERNAME/YOUR_REPO">More Work</a></h3>
+
+      <sub><b>everything else</b></sub>
+
+      <p>More projects live here.</p>
+
+    </td>
+
+  </tr>
+
+</table>
+
+
+## 🧰 stack
+
+
+<p align="center">
+
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
+
+</p>
+
+
+<p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
+
+
+<p align="center">
+
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
+
+</p>
+
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Your sign-off line" /></p>
