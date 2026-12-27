@@ -40,18 +40,17 @@
 me = {
     "name":     "Aritra Pal",
     "username": "aritrapal888",
-    "does":     "Builds software and explores AI-powered solutions",
+    "does":     "Builds software WITH AI AGENTS ;) and explores AI-powered solutions",
     "based":    "Haldia Institute of Technology, India",
     "status":   "B.Tech student — 2nd year",
     "degree":   "Bachelor of Technology in Computer Science and Engineering (AI & ML), Haldia Institute of Technology",
-    "learning": [
-        "Artificial Intelligence and Machine Learning",
-        "Computer Vision",
-        "Full-Stack Development",
-        "Prompt Engineering",
-        "Building with AI Agents",
-        "AI-Assisted Development Workflows"
-    ],
+    "learning": ["Artificial Intelligence and Machine Learning",
+                 "Computer Vision",
+                 "Full-Stack Development",
+                 "Prompt Engineering",
+                 "Building with AI Agents",
+                 "AI-Assisted Development Workflows"
+                 ],
     "speaks":   ["English", "Bengali", "Hindi"],
     "pronouns": "He/Him",
 }
@@ -65,14 +64,14 @@ I'm a Computer Science undergraduate specialising in Artificial Intelligence and
 |---|---|
 | 2025 | Started B.Tech in Computer Science and Engineering (AI & ML) at Haldia Institute of Technology. |
 | 2026 | Continued developing projects across AI/ML, computer vision, full-stack and Android development. |
-| 2026 | Worked on Aero Atlas for NASA Space Apps 2026. |
+| 2026 | Worked on Aero Atlas for NASA Space Apps 2026 and other projects. |
 
 ## Experience & Collaboration
 
 | Role | Organisation | What I Do |
 |---|---|---|
-| Video Editor | IEEE HIT Student Branch | Contribute to video editing and creative content for student-branch activities. |
-| Project Team Member | Team 4 Loops | Collaborate on software projects involving AI/ML, computer vision, Android development and full-stack systems. |
+| Video Editor | IEEE HIT Student Branch | Contributed to video editing and creative content for student-branch activities. |
+| Project Team Member(CURRENTLY) | Team 4 Loops | Collaborate on software projects involving AI/ML, computer vision, Android development and full-stack systems. |
 
 ## Featured Projects
 
