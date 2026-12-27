@@ -49,18 +49,15 @@ me = {
     "status":   "B.Tech student — 2nd year",
     "degree":   "Bachelor of Technology in Computer Science and Engineering (AI & ML), Haldia Institute of Technology",
     "learning": ["Artificial Intelligence and Machine Learning",
-                 "Computer Vision",
-                 "Full-Stack Development",
-                 "Prompt Engineering",
-                 "Building with AI Agents",
-                 "AI-Assisted Development Workflows"
+                 "Computer Vision", "Full-Stack Development",
+                 "Prompt Engineering","Building with AI Agents", "AI-Assisted Development Workflows"
                  ],
     "speaks":   ["English", "Bengali", "Hindi"],
     "pronouns": "He/Him",
 }
 ```
 
-I'm a Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning. I enjoy building software, exploring emerging AI technologies, and turning ideas into practical projects. I'm particularly interested in AI-powered development, computer vision, and full-stack engineering.
+CSE undergraduate specialising in AI & ML, passionate about prompt engineering, AI-driven development, and building innovative projects. Constantly experimenting, learning, and growing into an independent developer.
 
 ## Journey
 
@@ -75,7 +72,8 @@ I'm a Computer Science undergraduate specialising in Artificial Intelligence and
 | Role | Organisation | What I Do |
 |---|---|---|
 | Video Editor | IEEE HIT Student Branch | Contributed to video editing and creative content for student-branch activities. |
-| Project Team Member(CURRENTLY) | Team 4 Loops | Collaborate on software projects involving AI/ML, computer vision, Android development and full-stack systems. |
+| Project Team Member (CURRENTLY) | Team 4 Loops | Collaborate on software projects involving AI/ML, computer vision, Android development and full-stack systems. |
+
 
 ## Featured Projects
 
@@ -83,7 +81,7 @@ I'm a Computer Science undergraduate specialising in Artificial Intelligence and
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Aero Atlas
+### 🪐 Aero Atlas
 **NASA Space Apps 2026**
 
 A 3D Mars exploration and EVA planning simulator focused on Jezero Crater.
@@ -104,7 +102,7 @@ A video-based football analytics platform using computer vision for player track
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Maitri
+### 🩷 Maitri
 
 An Android personal-safety and community-response application featuring SOS support, responder discovery and trusted-circle functionality.
 
@@ -115,14 +113,15 @@ An Android personal-safety and community-response application featuring SOS supp
 
 ### 📊 More Work
 
-- [Data Vortex](https://github.com/aritrapal888/Data-Vortex) — Data science, NLP and machine learning.
-- [KARIGAR](https://github.com/aritrapal888/KARIGAR) — Backend and API development.
-- [SETU](https://github.com/aritrapal888/SETU---TEJAS-INDIA-HACKATHON) — Bihar tourism marketplace.
-- [FUNBOARD](https://github.com/aritrapal888/hack4haldia) — Real-time collaborative whiteboard.
+- 🌐 [Data Vortex](https://github.com/aritrapal888/Data-Vortex) — Data science, NLP and machine learning.
+- 🛠️ [KARIGAR](https://github.com/aritrapal888/KARIGAR) — Backend and API development.
+- 🌉 [SETU](https://github.com/aritrapal888/SETU---TEJAS-INDIA-HACKATHON) — Bihar tourism marketplace.
+- 🎨 [FUNBOARD](https://github.com/aritrapal888/hack4haldia) — Real-time collaborative whiteboard.
 
 </td>
 </tr>
 </table>
+
 
 ## Tech Stack & Tools
 
