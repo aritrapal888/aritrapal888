@@ -133,25 +133,23 @@ An Android personal-safety and community-response application featuring SOS supp
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/aritrapal888">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:aritrapal.bnk@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
 <a href="https://aritra-portfolio.vercel.app">
-  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel">
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel"/>
   <strong> EXPLORE PORTFOLIO</strong>
 </a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
-  <img src="https://img.icons8.com/color/48/linkedin.png" width="18" height="18" alt="LinkedIn">
-  <strong> LINKEDIN</strong>
-</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://github.com/aritrapal888">
-  <img src="https://cdn.simpleicons.org/github/F4F4F2" width="18" height="18" alt="GitHub">
-  <strong> GITHUB</strong>
-</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="mailto:aritrapal.bnk@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email">
-  <strong> EMAIL</strong>
-</a>
+
 
 <br/><br/>
 
