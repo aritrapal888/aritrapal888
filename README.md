@@ -13,12 +13,15 @@
 <a href="https://github.com/aritrapal888">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://aritra-portfolio.vercel.app">
-  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel"/>
-  <strong> PORTFOLIO</strong>
-</a>
 <a href="mailto:aritrapal.bnk@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<a href="https://aritra-portfolio.vercel.app">
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel"/>
+  <strong> EXPLORE PORTFOLIO</strong>
 </a>
 
 <br/><br/>
