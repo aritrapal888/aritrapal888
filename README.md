@@ -1,24 +1,35 @@
 
 <div align="center">
 
-<a href="https://github.com/aritrapal888"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Aritra%20Pal&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=CSE%20(AI%20%26%20ML)%20Undergraduate%20%C2%B7%20Software%20Developer&descSize=24&descAlignY=64" width="100%" alt="Aritra Pal" /></a>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Aritra%20Pal&fontSize=80&fontColor=FFFFFF&animation=fadeIn&desc=CSE%20(AI%20%26%20ML)%20Undergraduate%20%7C%20Software%20Developer&descSize=18&descAlignY=75" width="100%" alt="Aritra Pal — CSE AI and ML Undergraduate" />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+with+code+and+curiosity.;%3E+exploring+AI%2C+ML+%26+full-stack+systems.;%3E+turning+ideas+into+working+projects." width="100%" alt="Building with code and curiosity" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A21517&center=true&vCenter=true&width=700&lines=Building+with+code+and+curiosity;Exploring+AI%2C+ML+%26+Full-Stack+Systems;Turning+ideas+into+working+projects" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://aritra-portfolio.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-E04F33?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/aritrapal888">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:aritrapal.bnk@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20ML)%20%7C%202025--2029-A21517?style=flat-square" alt="B.Tech CSE AI and ML"/>
+<img src="https://img.shields.io/badge/NASA-Space%20Apps%202026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"/>
 
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://aritra-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-A21517?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="mailto:aritrapal.bnk@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE_(AI%20%26%20ML)-2025--2029-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="B.Tech CSE AI ML 2025–2029" />
-  <img src="https://img.shields.io/badge/NASA-Space_Apps_2026-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="NASA Space Apps 2026" />
-</p>
-
-## 🧬 about
+## About Me
 
 ```python
 me = {
@@ -26,7 +37,7 @@ me = {
     "username": "aritrapal888",
     "does":     "Builds software and explores AI-powered solutions",
     "based":    "Haldia Institute of Technology, India",
-    "status":   " B.Tech student - 2nd yr",
+    "status":   " B.Tech student — 2nd yr",
     "degree":   "B.Tech CSE (AI & ML), Haldia Institute of Technology",
     "learning": [
         "Artificial Intelligence and Machine Learning",
@@ -41,68 +52,63 @@ me = {
 }
 ```
 
-## 📍 timeline
+I'm a Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning. I enjoy building software, exploring emerging AI technologies, and turning ideas into practical projects. I'm particularly interested in AI-powered development, computer vision, and full-stack engineering.
+
+## Journey
 
 | Year | Milestone |
 |---|---|
 | 2025 | Started B.Tech in Computer Science and Engineering (AI & ML) at Haldia Institute of Technology. |
-| 2026 | Continued developing projects across AI/ML, computer vision, full-stack development and Android development. |
+| 2026 | Continued developing projects across AI/ML, computer vision, full-stack and Android development. |
 | 2026 | Worked on Aero Atlas for NASA Space Apps 2026. |
 
-## 💼 experience
+## Experience & Collaboration
 
-| Role | Organization | Description |
+| Role | Organisation | What I Do |
 |---|---|---|
 | Video Editor | IEEE HIT Student Branch | Contribute to video editing and creative content for student-branch activities. |
 | Project Team Member | Team 4 Loops | Collaborate on software projects involving AI/ML, computer vision, Android development and full-stack systems. |
 
-## 🚀 projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Aero Atlas](https://github.com/aritrapal888/aeroAtlas_)
+### 🚀 Aero Atlas
+**NASA Space Apps 2026**
 
-**3D Mars Exploration & EVA Planning**
+A 3D Mars exploration and EVA planning simulator focused on Jezero Crater.
 
-A 3D Mars exploration and EVA planning simulator focused on Jezero Crater, featuring terrain visualization and astronaut mission planning.
-
-`JavaScript` `3D Visualization` `NASA Data`
-
-<a href="https://aeroatlas.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-A21517?style=for-the-badge" alt="Live Demo" /></a>
+[Repository](https://github.com/aritrapal888/aeroAtlas_) · [Live Demo](https://aeroatlas.onrender.com)
 
 </td>
 <td width="50%" valign="top">
 
-### [MatchVision](https://github.com/aritrapal888/matchVISION)
+### ⚽ MatchVision
 
-**AI-Powered Football Analytics**
+A video-based football analytics platform using computer vision for player tracking, team analytics, heatmaps and tactical observations.
 
-A video-based football analytics platform that converts match footage into structured player tracking, team analytics, heatmaps, passing insights and tactical observations.
-
-`Python` `Computer Vision` `Machine Learning`
+[Repository](https://github.com/aritrapal888/matchVISION)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Maitri](https://github.com/aritrapal888/maitri)
+### 🛡️ Maitri
 
-**Android Personal Safety & Community Response**
+An Android personal-safety and community-response application featuring SOS support, responder discovery and trusted-circle functionality.
 
-A community-powered Android safety application featuring SOS alerts, nearby responder discovery, trusted contacts and privacy-controlled location sharing.
-
-`Kotlin` `Android` `FastAPI`
+[Repository](https://github.com/aritrapal888/maitri)
 
 </td>
 <td width="50%" valign="top">
 
-### More Work
+### 📊 More Work
 
-- [Data Vortex A'26](https://github.com/aritrapal888/Data-Vortex) — Data science, machine learning and NLP.
-- [KARIGAR](https://github.com/aritrapal888/KARIGAR) — Backend development and APIs.
+- [Data Vortex](https://github.com/aritrapal888/Data-Vortex) — Data science, NLP and machine learning.
+- [KARIGAR](https://github.com/aritrapal888/KARIGAR) — Backend and API development.
 - [SETU](https://github.com/aritrapal888/SETU---TEJAS-INDIA-HACKATHON) — Bihar tourism marketplace.
 - [FUNBOARD](https://github.com/aritrapal888/hack4haldia) — Real-time collaborative whiteboard.
 
@@ -110,26 +116,33 @@ A community-powered Android safety application featuring SOS alerts, nearby resp
 </tr>
 </table>
 
-## 🧰 stack
+## Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Technology stack" />
-</p>
+<div align="center">
 
-## 📬 contact
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Technology and tools"/>
 
-I'm always open to connecting, collaborating and learning through building.
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">LinkedIn</a> ·
-  <a href="https://aritra-portfolio.vercel.app">Portfolio</a> ·
-  <a href="https://github.com/aritrapal888">GitHub</a>
-</p>
+## Connect With Me
 
-<p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-A21517?style=for-the-badge" alt="Email" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=100&section=footer&text=Ideas%20into%20systems.%20One%20commit%20at%20a%20time.&fontSize=20&fontColor=FFFFFF" width="100%" alt="Ideas into systems. One commit at a time." />
-</p>
+<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/aritrapal888">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://aritra-portfolio.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-E04F33?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A21517,100:0A0A0A&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
