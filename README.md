@@ -7,24 +7,18 @@
 
 <br/>
 
-<a href="https://aritra-portfolio.vercel.app">
-  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel">
-  <strong> EXPLORE PORTFOLIO</strong>
-</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
-  <img src="https://img.icons8.com/color/48/linkedin.png" width="18" height="18" alt="LinkedIn">
-  <strong> LINKEDIN</strong>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://github.com/aritrapal888">
-  <img src="https://cdn.simpleicons.org/github/F4F4F2" width="18" height="18" alt="GitHub">
-  <strong> GITHUB</strong>
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://aritra-portfolio.vercel.app">
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel"/>
+  <strong> PORTFOLIO</strong>
+</a>
 <a href="mailto:aritrapal.bnk@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email">
-  <strong> EMAIL</strong>
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
