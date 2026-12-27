@@ -3,27 +3,33 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Aritra%20Pal&fontSize=80&fontColor=FFFFFF&animation=fadeIn&desc=CSE%20(AI%20%26%20ML)%20Undergraduate%20%7C%20Software%20Developer&descSize=18&descAlignY=75" width="100%" alt="Aritra Pal — CSE AI and ML Undergraduate" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A21517&center=true&vCenter=true&width=700&lines=Building+with+code+and+curiosity;Exploring+AI%2C+ML+%26+Full-Stack+Systems;Turning+ideas+into+working+projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A21517&center=true&vCenter=true&width=700&lines=Building+with+code+and+AI AGENTS;Exploring+AI%2C+ML+%26+Full-Stack+Systems;Turning+ideas+into+working+projects" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://aritra-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-E04F33?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel">
+  <strong> EXPLORE PORTFOLIO</strong>
 </a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.icons8.com/color/48/linkedin.png" width="18" height="18" alt="LinkedIn">
+  <strong> LINKEDIN</strong>
 </a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://github.com/aritrapal888">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/github/F4F4F2" width="18" height="18" alt="GitHub">
+  <strong> GITHUB</strong>
 </a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="mailto:aritrapal.bnk@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email">
+  <strong> EMAIL</strong>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20ML)%20%7C%202025--2029-A21517?style=flat-square" alt="B.Tech CSE AI and ML"/>
-<img src="https://img.shields.io/badge/NASA-Space%20Apps%202026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"/>
+<img src="https://img.shields.io/badge/BACHELOR%20OF%20TECHNOLOGY-COMPUTER%20SCIENCE%20%26%20ENGINEERING%20(AI%20%26%20ML)%20%7C%202025--2029-A21517?style=flat-square" alt="Bachelor of Technology in Computer Science and Engineering AI and ML, 2025–2029"/>
 
 </div>
 
@@ -37,8 +43,8 @@ me = {
     "username": "aritrapal888",
     "does":     "Builds software and explores AI-powered solutions",
     "based":    "Haldia Institute of Technology, India",
-    "status":   " B.Tech student — 2nd yr",
-    "degree":   "B.Tech CSE (AI & ML), Haldia Institute of Technology",
+    "status":   "B.Tech student — 2nd year",
+    "degree":   "Bachelor of Technology in Computer Science and Engineering (AI & ML), Haldia Institute of Technology",
     "learning": [
         "Artificial Intelligence and Machine Learning",
         "Computer Vision",
@@ -135,9 +141,10 @@ An Android personal-safety and community-response application featuring SOS supp
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://aritra-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-E04F33?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel"/>
+  <strong> PORTFOLIO</strong>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:aritrapal.bnk@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
