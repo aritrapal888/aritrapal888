@@ -5,7 +5,11 @@
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A21517,100:0A0A0A&height=100&section=header" width="100%" alt="Footer"/>
 
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Aritra%20Pal&fontSize=80&fontColor=FFFFFF&animation=fadeIn&desc=CSE%20(AI%20%26%20ML)%20Undergraduate%20%7C%20Software%20Developer&descSize=18&descAlignY=75" width="100%" alt="Aritra Pal — CSE AI and ML Undergraduate" />
+<div align="center">
+  <img src="./docs/readme-hero.svg"
+       width="100%"
+       alt="Aritra Pal — CSE AI and ML Undergraduate | Software Developer"/>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A21517&center=true&vCenter=true&width=700&lines=Building+with+code+and+AI+Agents;Exploring+AI%2C+ML+%26+Full-Stack+Systems;Turning+ideas+into+working+projects" alt="Typing SVG" />
 
